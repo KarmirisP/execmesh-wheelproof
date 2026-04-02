@@ -1,0 +1,17 @@
+{
+  "mode": "triplet",
+  "digits": 100,
+  "offsets": [0, 2, 6],
+  "basis": [2, 3, 5, 7, 11, 13],
+  "total_runs": 30,
+  "valid_runs": 30,
+  "median_speedup": 7.312,
+  "mean_speedup": 36.626,
+  "mean_log_speedup": 2.220,
+  "log_speedup_ci_95": [1.715, 2.773],
+  "paired_sign_permutation_p": 0.00005,
+  "min_speedup": 0.98,
+  "max_speedup": 362.98,
+  "hardware": "12-core AMD, C++/GMP -O3",
+  "note": "Each run: both engines start from same random 100-digit seed"
+}

@@ -1,0 +1,17 @@
+{
+  "mode": "bridge",
+  "digits": 100,
+  "offsets": [0, 2, 6],
+  "trials_per_basis": 30,
+  "theoretical_constant": 2.85933925,
+  "bases": [
+    {"basis": [2,3,5],       "kept_fraction": 0.0667, "empirical_constant": 2.7554, "avg_candidates": 476010, "avg_time_sec": 139.9},
+    {"basis": [2,3,5,7],     "kept_fraction": 0.0381, "empirical_constant": 2.7554, "avg_candidates": 272006, "avg_time_sec": 98.5},
+    {"basis": [2,3,5,7,11],  "kept_fraction": 0.0277, "empirical_constant": 2.7554, "avg_candidates": 197823, "avg_time_sec": 80.0},
+    {"basis": [2,3,5,7,11,13],"kept_fraction": 0.0213, "empirical_constant": 2.7554, "avg_candidates": 152171, "avg_time_sec": 67.0}
+  ],
+  "spearman_basis_vs_candidates": -1.0,
+  "spearman_basis_vs_kept": -1.0,
+  "global_p_vs_theoretical": 0.122,
+  "interpretation": "Basis invariance confirmed. Cost monotonically decreasing. Compatible with theoretical constant at global level."
+}

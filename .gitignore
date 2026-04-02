@@ -1,0 +1,30 @@
+# Proprietary binaries (NEVER commit)
+poly_engine
+prime_engine
+naive_engine
+naive_poly_engine
+rust_naive_grinder/
+*.sig
+private_key.pem
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+venv/
+.env
+
+# Node
+node_modules/
+dist/
+
+# Build artifacts
+*.o
+*.exe
+benchmark_output/
+demo_video/
+records/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,14 @@
+{
+  "mode": "bn_curve_vs_rust",
+  "digit_scale": 10,
+  "polynomials": [
+    "p(x) = 36x^4 + 36x^3 + 24x^2 + 6x + 1",
+    "n(x) = 36x^4 + 36x^3 + 18x^2 + 6x + 1"
+  ],
+  "wheel_basis": [2, 3, 5, 7, 11, 13],
+  "wheel_kept_fraction": 0.4945,
+  "opponent": "Rust rug crate (release mode, LTO)",
+  "result": "2.0x median speedup (C++ wheel vs Rust naive)",
+  "hardware": "12-core AMD",
+  "note": "Sealed with RSA-2048 digital signatures"
+}
