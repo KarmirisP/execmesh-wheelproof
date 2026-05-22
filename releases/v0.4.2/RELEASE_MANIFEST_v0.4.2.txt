@@ -1,0 +1,38 @@
+ExecMesh Release v0.4.2
+=======================
+
+Release purpose:
+- Public worker release candidate.
+- Seed-bound WheelProof verification.
+- Spark MSM native-affine verification.
+- Data-layer payload package.
+- Primary oracle source snapshot.
+- Sunset backup-oracle standby package.
+
+Validated live before packaging:
+- WheelProof accepted by oracle.
+- Spark MSM accepted by oracle.
+- Worker reward wallet attribution fixed.
+- Operator signer separated from reward wallet.
+- Linux GUI worker package checksum verified on DAWN.
+- Windows GUI worker package checksum verified on DAWN.
+- Backup oracle service installed disabled/inactive on Sunset.
+
+Important operational notes:
+- DAWN is the primary oracle.
+- Sunset backup oracle is packaged and installed as disabled standby.
+- Do not run DAWN and Sunset as simultaneous active writers until leader election/advisory locking is implemented.
+- Public workers require only reward wallet, not private key.
+- Tauri updater signing exists for Windows package, but Windows Authenticode signing is not yet included.
+
+Artifacts:
+./backup_oracle/execmesh_backup_oracle_v0.4.2_sunset.tar.gz
+./backup_oracle/execmesh_backup_oracle_v0.4.2_sunset.tar.gz.sha256
+./data_layer/execmesh_data_layer_v0.4.2_20260522_011657.tar.gz
+./data_layer/execmesh_data_layer_v0.4.2_20260522_011657.tar.gz.sha256
+./linux_worker/execmesh-worker-linux-x86_64-gui-v0.4.2.tar.gz
+./linux_worker/execmesh-worker-linux-x86_64-gui-v0.4.2.tar.gz.sha256
+./oracle/execmesh_oracle_source_snapshot_20260522_011452.tar.gz
+./oracle/execmesh_oracle_source_snapshot_20260522_011452.tar.gz.sha256
+./windows_worker/windows_gui_v0.4.2_signed_20260522_220318.tar.gz
+./windows_worker/windows_gui_v0.4.2_signed_20260522_220318.tar.gz.sha256
